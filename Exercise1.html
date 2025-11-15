@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise1</title>
+</head>
+<style>
+    .container{
+        display:grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(4,100px);
+        gap: 20px;
+        background-color: black;
+        border: 20px solid black;
+        
+    }
+
+    .Item{
+        background-color:blueviolet;
+        color: aliceblue;
+    }
+    .item1{
+        grid-column: span 3;
+    }
+    .item2{
+        grid-row: span 2;
+    }
+    .item5{
+       grid-column: span 2;
+    }
+    .item6{
+        grid-column: span 3;
+    }
+</style>
+<body>
+    <div class="container">
+        <div class="Item item1">a</div>
+        <div class="Item item2">b</div>
+        <div class="Item item3">c</div>
+        <div class="Item item4">d</div>
+        <div class="Item item5">e</div>
+        <div class="Item item6">f</div>
+    </div>
+</body>
+</html>
